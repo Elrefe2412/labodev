@@ -8,15 +8,15 @@
 <body>
     <header id="header">
         <div id="logo">
-            <img src="photo-de-vote.jpg" alt="photo de vote"><br>
+            <img src="logo.png" alt="photo de vote"><br>
             <h2>vote à la maison</h2>  
         </div>
         <div class="menu">
             <nav>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="About.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -24,42 +24,46 @@
             <a href="contact.html">Contactez nous</a>
         </div>
     </header>
-    <!-- <h1>BONJOUR LE MONDE</h1>
-    <p>Ceci est un paragraphe</p>
-    <div>
-        <span>formulaire a realiser
-            <ol><li>creation de compte</li> 
-                <ul>
-                    <li>Nom</li>
-                    <li>Prénom</li>
-                    <li>Email</li>
-                    <li>Mot de passe</li>
-                    <li>Confirmer le mot de passe</li>
-                    <li>Numéro de téléphone</li>
-                    <li>Adresse</li>
-                    <li>sport preferer</li>
-                    <li>boutton</li>
-                    <li>lien de connexion</li>
-                </ul>
-                <li>Authentification</li> 
-                <ul>
-                    <li>Email</li>
-                    <li>Mot de passe</li>
-                    <li>boutton</li>
-                    <li>lien de mot de passe oublier</li>
-                    <li>lien de creation de compte</li>
-                </ul>
-            </ol>
-        </span>
-        <ul>
-            <li>Developpement web fullstack</li>
-            <li>Businness Intelligence</li>     
-            <li>Digital Marketing</li>
-        </ul>
-        <a href="https://www.facebook.com/share/r/1847Y7vzqz/">reel facebook</a>
+    <div class="formulaire">
+        <h3>Formulaire de creation de compte </h3>
+        <form action="submit.html" method="post">
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" name="nom" required><br>
+            <label for="prenom">Prénom:</label>
+            <input type="text" id="prenom" name="prenom" required><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="password">Mot de passe:</label>
+            <input type="password" id="password" name="password" required><br>
+            <label for="confirm_password">Confirmer le mot de passe:</label>
+            <input type="password" id="confirm_password" name="confirm_password" required><br>
+            <label for="phone">Numéro de téléphone:</label>
+            <input type="tel" id="phone" name="phone" required><br>
+            <label for="address">Adresse:</label>
+            <input type="text" id="address" name="address" required><br>
+            <label for="sport">Sport préféré:</label>
+            <select name="sport" id="sport">
+                <option value="football">Football</option>
+                <option value="basketball">Basketball</option>
+                <option value="tennis">Tennis</option>
+                <option value="natation">Natation</option>
+                <option value="autre">Autre</option>
+            </select> <br>
+            <input type="submit" value="Soumettre"> <br>
+            <a href="login.html">Déjà un compte? Connectez-vous ici.</a>
+        </form>
     </div>
-    <aside>
-        <span>espace publicitaire</span>
-    </aside> -->
+    <div class="formulaire">
+        <form action="login.html" method="post">
+            <h3>Formulaire de connexion</h3>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="password">Mot de passe:</label>
+            <input type="password" id="password" name="password" required><br>
+            <input type="submit" value="Se connecter">
+            <a href="#">Mot de passe oublié?</a>
+            <a href="#">Créer un compte</a>
+        </form>
+    </div>
 </body>
 </html>
