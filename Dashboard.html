@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3>🏫 EduManage</h3>
+                <p>Lycée International</p>
+            </div>
+            
+            <ul class="sidebar-nav">
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link active">
+                        <i class="fas fa-home"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="eleves.html" class="nav-link">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>Élèves</span>
+                        <span class="badge">345</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="professeurs.html" class="nav-link">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <span>Professeurs</span>
+                        <span class="badge">28</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="classes.html" class="nav-link">
+                        <i class="fas fa-door-open"></i>
+                        <span>Classes</span>
+                        <span class="badge">15</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="emploi-temps.html" class="nav-link">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Emploi du temps</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="notes.html" class="nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Notes</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="parametres.html" class="nav-link">
+                        <i class="fas fa-cog"></i>
+                        <span>Paramètres</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <button class="menu-toggle" onclick="toggleSidebar()">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Rechercher...">
+                </div>
+                
+                <div class="user-menu">
+                    <div class="notification">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    
+                    <div class="user-profile">
+                        <div class="user-avatar">JD</div>
+                        <div class="user-info">
+                            <h6>Jean Dupont</h6>
+                            <small>Administrateur</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Statistics Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <h3>Total Élèves</h3>
+                        <div class="stat-number">345</div>
+                        <small style="color: #28a745;">+12 cette semaine</small>
+                    </div>
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <h3>Professeurs</h3>
+                        <div class="stat-number">28</div>
+                        <small>15 femmes, 13 hommes</small>
+                    </div>
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #f72585, #b5179e);">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <h3>Classes</h3>
+                        <div class="stat-number">15</div>
+                        <small>De la 6ème à la Terminale</small>
+                    </div>
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #4cc9f0, #4895ef);">
+                        <i class="fas fa-door-open"></i>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <h3>Présences aujourd'hui</h3>
+                        <div class="stat-number">312/345</div>
+                        <small style="color: #28a745;">90.4% de présence</small>
+                    </div>
+                    <div class="stat-icon" style="background: linear-gradient(135deg, #f8961e, #f3722c);">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Charts Section -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 25px; margin-bottom: 30px;">
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Présences hebdomadaires</h2>
+                        <button class="btn btn-outline">
+                            <i class="fas fa-download"></i> Exporter
+                        </button>
+                    </div>
+                    <div style="padding: 20px;">
+                        <div style="height: 250px; background: linear-gradient(90deg, #4361ee20, #3f37c920); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="color: var(--gray-color);">Graphique des présences</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Répartition par classe</h2>
+                        <button class="btn btn-outline">Détails</button>
+                    </div>
+                    <div style="padding: 20px;">
+                        <div style="height: 250px; background: linear-gradient(90deg, #4cc9f020, #4895ef20); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+                            <span style="color: var(--gray-color);">Camembert des effectifs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Recent Students -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>Derniers élèves inscrits</h2>
+                    <a href="eleves.html" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Ajouter un élève
+                    </a>
+                </div>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Matricule</th>
+                                <th>Nom & Prénom</th>
+                                <th>Classe</th>
+                                <th>Date inscription</th>
+                                <th>Statut</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2024001</td>
+                                <td>Martin Sophie</td>
+                                <td>3ème A</td>
+                                <td>15/01/2024</td>
+                                <td><span class="status-badge status-present">Présent</span></td>
+                                <td>
+                                    <button class="action-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn"><i class="fas fa-edit"></i></button>
+                                    <button class="action-btn"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024002</td>
+                                <td>Dubois Thomas</td>
+                                <td>2nde B</td>
+                                <td>14/01/2024</td>
+                                <td><span class="status-badge status-absent">Absent</span></td>
+                                <td>
+                                    <button class="action-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn"><i class="fas fa-edit"></i></button>
+                                    <button class="action-btn"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2024003</td>
+                                <td>Bernard Emma</td>
+                                <td>Terminale C</td>
+                                <td>13/01/2024</td>
+                                <td><span class="status-badge status-retard">Retard</span></td>
+                                <td>
+                                    <button class="action-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn"><i class="fas fa-edit"></i></button>
+                                    <button class="action-btn"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Schedule Preview -->
+            <div class="card">
+                <div class="card-header">
+                    <h2>Cours du jour</h2>
+                    <span style="color: var(--gray-color);">Lundi 24 Février 2026</span>
+                </div>
+                <div style="padding: 20px;">
+                    <div style="display: grid; gap: 15px;">
+                        <div style="display: grid; grid-template-columns: 100px 1fr 150px; align-items: center; padding: 10px; background: #f8f9fa; border-radius: 8px;">
+                            <span style="font-weight: 500;">08h - 10h</span>
+                            <span>Mathématiques - 3ème A</span>
+                            <span style="color: var(--gray-color);">M. Dupont</span>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 100px 1fr 150px; align-items: center; padding: 10px; background: #f8f9fa; border-radius: 8px;">
+                            <span style="font-weight: 500;">10h - 12h</span>
+                            <span>Français - 2nde B</span>
+                            <span style="color: var(--gray-color);">Mme Martin</span>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 100px 1fr 150px; align-items: center; padding: 10px; background: #f8f9fa; border-radius: 8px;">
+                            <span style="font-weight: 500;">14h - 16h</span>
+                            <span>Physique - Terminale C</span>
+                            <span style="color: var(--gray-color);">M. Bernard</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script>
+        function toggleSidebar() {
+            document.querySelector('.sidebar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

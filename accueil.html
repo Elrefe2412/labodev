@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion Établissement - Accueil</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card fade-in">
+            <div class="login-header">
+                <div class="logo-circle">
+                    <i class="fas fa-school"></i>
+                </div>
+                <h2>EduManage</h2>
+                <p>Plateforme de gestion scolaire</p>
+            </div>
+            
+            <form>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" class="form-control" placeholder="exemple@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label>Mot de passe</label>
+                    <input type="password" class="form-control" placeholder="••••••••">
+                </div>
+                
+                <div style="margin: 20px 0; display: flex; align-items: center; justify-content: space-between;">
+                    <label style="display: flex; align-items: center; gap: 8px;">
+                        <input type="checkbox"> Se souvenir de moi
+                    </label>
+                    <a href="#" style="color: var(--primary-color); text-decoration: none; font-size: 14px;">
+                        Mot de passe oublié?
+                    </a>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Se connecter
+                </button>
+                
+                <div style="text-align: center; margin-top: 20px;">
+                    <p style="color: var(--gray-color); font-size: 14px;">
+                        Version démo • Utilisez admin@demo.com / 123456
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emploi du Temps</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .schedule-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .schedule-tabs {
+            display: flex;
+            gap: 10px;
+            background: #f8f9fa;
+            padding: 5px;
+            border-radius: 30px;
+        }
+        
+        .schedule-tab {
+            padding: 8px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .schedule-tab.active {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .day-header {
+            text-align: center;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .day-header h4 {
+            color: var(--dark-color);
+            font-size: 16px;
+        }
+        
+        .time-slot {
+            font-weight: 600;
+            color: var(--dark-color);
+            padding: 10px;
+            text-align: center;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <!-- Sidebar identique -->
+        </aside>
+        
+        <main class="main-content">
+            <div class="top-bar">
+                <!-- Top bar identique -->
+            </div>
+            
+            <!-- Schedule Header -->
+            <div class="schedule-header">
+                <div>
+                    <h1 style="color: var(--dark-color); font-size: 28px;">Emploi du Temps</h1>
+                    <p style="color: var(--gray-color);">Gérez les emplois du temps par classe</p>
+                </div>
+                
+                <div style="display: flex; gap: 10px;">
+                    <select class="form-control" style="width: 150px;">
+                        <option>Semaine 8</option>
+                        <option>Semaine 9</option>
+                        <option>Semaine 10</option>
+                    </select>
+                    
+                    <select class="form-control" style="width: 150px;">
+                        <option>3ème A</option>
+                        <option>3ème B</option>
+                        <option>2nde A</option>
+                    </select>
+                    
+                    <button class="btn btn-primary">
+                        <i class="fas fa-print"></i> Imprimer
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Schedule Tabs -->
+            <div class="schedule-tabs">
+                <span class="schedule-tab active">Lundi</span>
+                <span class="schedule-tab">Mardi</span>
+                <span class="schedule-tab">Mercredi</span>
+                <span class="schedule-tab">Jeudi</span>
+                <span class="schedule-tab">Vendredi</span>
+                <span class="schedule-tab">Samedi</span>
+            </div>
+            
+            <!-- Schedule Grid -->
+            <div class="card">
+                <div style="padding: 20px;">
+                    <div class="day-header">
+                        <h4>Lundi 24 Février 2026 - 3ème A</h4>
+                    </div>
+                    
+                    <!-- Schedule -->
+                    <div style="display: grid; gap: 15px;">
+                        <!-- 8h-10h -->
+                        <div style="display: grid; grid-template-columns: 120px 1fr 200px 50px; gap: 15px; align-items: center; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                            <div class="time-slot">08h00 - 10h00</div>
+                            <div>
+                                <h5 style="font-weight: 600;">Mathématiques</h5>
+                                <small style="color: var(--gray-color);">Salle 101</small>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <div style="width: 30px; height: 30px; background: #4361ee; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">
+                                    MD
+                                </div>
+                                <span>M. Dupont</span>
+                            </div>
+                            <button class="action-btn"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                        
+                        <!-- 10h-12h -->
+                        <div style="display: grid; grid-template-columns: 120px 1fr 200px 50px; gap: 15px; align-items: center; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                            <div class="time-slot">10h00 - 12h00</div>
+                            <div>
+                                <h5 style="font-weight: 600;">Français</h5>
+                                <small style="color: var(--gray-color);">Salle 103</small>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <div style="width: 30px; height: 30px; background: #f72585; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">
+                                    ML
+                                </div>
+                                <span>Mme Laurent</span>
+                            </div>
+                            <button class="action-btn"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                        
+                        <!-- Pause Déjeuner -->
+                        <div style="text-align: center; padding: 10px; background: #e9ecef; border-radius: 8px; color: var(--gray-color);">
+                            <i class="fas fa-utensils"></i> Pause déjeuner (12h00 - 14h00)
+                        </div>
+                        
+                        <!-- 14h-16h -->
+                        <div style="display: grid; grid-template-columns: 120px 1fr 200px 50px; gap: 15px; align-items: center; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                            <div class="time-slot">14h00 - 16h00</div>
+                            <div>
+                                <h5 style="font-weight: 600;">Physique-Chimie</h5>
+                                <small style="color: var(--gray-color);">Labo 2</small>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <div style="width: 30px; height: 30px; background: #4cc9f0; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">
+                                    MB
+                                </div>
+                                <span>M. Bernard</span>
+                            </div>
+                            <button class="action-btn"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                        
+                        <!-- 16h-18h -->
+                        <div style="display: grid; grid-template-columns: 120px 1fr 200px 50px; gap: 15px; align-items: center; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                            <div class="time-slot">16h00 - 18h00</div>
+                            <div>
+                                <h5 style="font-weight: 600;">Sport</h5>
+                                <small style="color: var(--gray-color);">Gymnase</small>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <div style="width: 30px; height: 30px; background: #f8961e; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px;">
+                                    MP
+                                </div>
+                                <span>M. Petit</span>
+                            </div>
+                            <button class="action-btn"><i class="fas fa-ellipsis-v"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Legend -->
+            <div class="card">
+                <div style="padding: 15px 20px;">
+                    <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div style="width: 12px; height: 12px; background: #4361ee; border-radius: 4px;"></div>
+                            <span>Mathématiques</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div style="width: 12px; height: 12px; background: #f72585; border-radius: 4px;"></div>
+                            <span>Français</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div style="width: 12px; height: 12px; background: #4cc9f0; border-radius: 4px;"></div>
+                            <span>Sciences</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div style="width: 12px; height: 12px; background: #f8961e; border-radius: 4px;"></div>
+                            <span>Sport</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
