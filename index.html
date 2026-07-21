@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylei.css">
     <title>Document</title>
 </head>
 <body>
     <header id="header">
         <div id="logo">
             <img src="logo.png" alt="photo de vote"><br>
-            <h2>vote à la maison</h2>  
+            <span>vote à la maison</span>  
         </div>
         <div class="menu">
             <nav>
@@ -24,56 +25,5 @@
             <a href="contact.html">Contactez nous</a>
         </div>
     </header>
-    <div class="formulaire">
-        <h3>Formulaire de creation de compte </h3>
-        <form action="submit.html" method="post">
-            <div class="ligne-champ">
-                <div class="form-group">
-                    <label for="nom">Nom:</label>
-                    <input type="text" id="nom" name="nom" required><br>
-                </div>
-                <div class="form-group">
-                    <label for="prenom">Prénom:</label>
-                    <input type="text" id="prenom" name="prenom" required><br>
-                </div>                
-            </div>
-
-            <div class="form-group">
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required><br>
-            </div>
-            <div class="form-group">
-                <label for="password">Mot de passe:</label>
-                <input type="password" id="password" name="password" required><br>
-            </div>
-            <div class="form-group">
-                <label for="confirm_password">Confirmer le mot de passe:</label>
-                <input type="password" id="confirm_password" name="confirm_password" required><br>
-            </div>
-            <div class="from-group">
-                <label for="phone">Numéro de téléphone:</label>
-                <input type="tel" id="phone" name="phone" required><br>
-            </div>
-            <div class="from-group">
-                <label for="address">Adresse:</label>
-                <input type="text" id="address" name="address" required><br>
-            </div>
-            <div class="from-group">
-                <label for="sport">Sport préféré:</label>
-                <select name="sport" id="sport">
-                    <option value="football">Football</option>
-                    <option value="basketball">Basketball</option>
-                    <option value="tennis">Tennis</option>
-                    <option value="natation">Natation</option>
-                    <option value="autre">Autre</option>
-                </select> <br>
-                <input type="submit" value="Soumettre"> <br>
-                <span>Déjà un compte?</span> <a href="authetificate.html"> Connectez-vous ici.</a>
-            </div>
-        </form>
-    </div>
-    <footer>
-        <p>&copy; 2026 vote à la maison. Tous droits réservés.</p>
-    </footer>
 </body>
 </html>
